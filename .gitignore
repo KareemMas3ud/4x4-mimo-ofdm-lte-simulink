@@ -9,6 +9,12 @@ slprj/
 *.slx.r*
 *.slx.autosave
 
+# Python build and environment artifacts
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
 # OS metadata
 .DS_Store
 Thumbs.db
