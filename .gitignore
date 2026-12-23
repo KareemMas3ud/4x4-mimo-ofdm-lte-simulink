@@ -1,0 +1,15 @@
+# MATLAB / Simulink build and cache artifacts
+slprj/
+*.slxc
+*.asv
+*.autosave
+*.mex*
+*.mat~
+*.m~
+*.slx.r*
+*.slx.autosave
+
+# OS metadata
+.DS_Store
+Thumbs.db
+desktop.ini
